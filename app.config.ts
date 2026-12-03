@@ -25,8 +25,9 @@ export default ({ config }: ConfigContext): ExpoConfig => ({
   },
   android: {
     package: identifier,
+    googleServicesFile: "./google-services.json",
     adaptiveIcon: {
-      backgroundColor: "#ffffff",
+      backgroundColor: "#111111",
       foregroundImage: "./assets/android-icon-foreground.png",
       backgroundImage: "./assets/android-icon-background.png",
       monochromeImage: "./assets/android-icon-monochrome.png",

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "43816874301",
+    "project_id": "arizonaagronegocios",
+    "storage_bucket": "arizonaagronegocios.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:43816874301:android:b06b67ca6e3125cc8a1554",
+        "android_client_info": {
+          "package_name": "br.com.arizonalog.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD7NDKTI892GL_eRUWkYPoZujM-DVk0VPM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
